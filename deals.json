@@ -1,5 +1,5 @@
 {
- "updated": "November 27, 2026",
+ "updated": "November 28, 2026",
  "deals": [
   {
    "name": "ESPACIO Nagoya Castle",
@@ -3582,6 +3582,20 @@
    "stay_end": "2027-12-15",
    "stay_text": "Mar 28 to Dec 15, 2027",
    "details": "Suites are up to 25% off with a $100 food and beverage credit, and Estate Residences are up to 25% off with a $400 food and beverage credit. Minimum four nights, blackout dates apply, for stays from March 28 to December 15, 2027. Exact dates and conditions to be confirmed with the hotel.",
+   "kids": false,
+   "advisor_booked": false
+  },
+  {
+   "name": "Anantara Rasananda Koh Phangan Villas",
+   "brand": "Anantara",
+   "location": "Koh Phangan, Thailand",
+   "area": "Asia",
+   "offer": "Fourth night free",
+   "book_by": "2026-12-30",
+   "stay_start": "2027-01-07",
+   "stay_end": "2027-04-15",
+   "stay_text": "Jan 7 to Apr 15, 2027",
+   "details": "Stay four consecutive nights and pay for three on the Best Flexible Rate, in any room type including the pool suites and villas. New bookings only, subject to availability. Full prepayment is due 31 days before arrival and cancellation is free up to 31 days before arrival. Plus Virtuoso amenities where applicable.",
    "kids": false,
    "advisor_booked": false
   }
