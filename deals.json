@@ -1,5 +1,5 @@
 {
- "updated": "November 29, 2026",
+ "updated": "November 30, 2026",
  "deals": [
   {
    "name": "ESPACIO Nagoya Castle",
@@ -28,20 +28,6 @@
    "details": "Parker's Holiday Playcation is a family stay with festive in-room decor, gifts beneath the tree, Bed and Brunch, and unlimited visits to the NoMI Lounge Hot Chocolate Bar. Exact dates and conditions to be confirmed with the hotel.",
    "kids": true,
    "advisor_booked": true
-  },
-  {
-   "name": "Holland America Line Black Friday sale",
-   "brand": "Holland America Line",
-   "location": "Select sailings",
-   "area": "Cruises",
-   "offer": "Up to 30% off eligible cruises plus prepaid crew appreciation",
-   "book_by": "2026-11-29",
-   "stay_start": "",
-   "stay_end": "",
-   "stay_text": "Select sailings",
-   "details": "Bookable from November 18 to 29, 2026. Also includes free fares for the third and fourth guests in a room and a 50% reduced deposit on more than 800 cruises. Guests who register for Early Access by November 10 can book from November 11. Exact dates and conditions to be confirmed with the cruise line.",
-   "kids": false,
-   "advisor_booked": false
   },
   {
    "name": "One&Only Palmilla",
@@ -2396,34 +2382,6 @@
    "advisor_booked": false
   },
   {
-   "name": "The Ranch Malibu",
-   "brand": "The Ranch",
-   "location": "Malibu, California, USA",
-   "area": "North America",
-   "offer": "Up to 25% off retreats",
-   "book_by": "2026-11-29",
-   "stay_start": "",
-   "stay_end": "2027-11-30",
-   "stay_text": "Through Nov 30, 2027",
-   "details": "The discount runs from 15% to 25% depending on the month of stay. It applies to new reservations only and blackout dates apply. It cannot be combined with other promotions or with the extra amenities Merritt can usually add.",
-   "kids": false,
-   "advisor_booked": true
-  },
-  {
-   "name": "The Ranch Hudson Valley",
-   "brand": "The Ranch",
-   "location": "Sloatsburg, New York, USA",
-   "area": "North America",
-   "offer": "Up to 25% off retreats",
-   "book_by": "2026-11-29",
-   "stay_start": "",
-   "stay_end": "2027-11-30",
-   "stay_text": "Through Nov 30, 2027",
-   "details": "The discount runs from 15% to 25% depending on the month of stay. It applies to new reservations only and blackout dates apply. It cannot be combined with other promotions or with the extra amenities Merritt can usually add.",
-   "kids": false,
-   "advisor_booked": true
-  },
-  {
    "name": "Crystal Serenity and Crystal Symphony",
    "brand": "Crystal",
    "location": "Select sailings",
@@ -3558,20 +3516,6 @@
    "advisor_booked": false
   },
   {
-   "name": "Round Hill Hotel & Villas",
-   "brand": "Round Hill Hotel & Villas",
-   "location": "Montego Bay, Jamaica",
-   "area": "Mexico and Caribbean",
-   "offer": "35% off, plus a $50 resort credit and 20% off spa",
-   "book_by": "2026-11-29",
-   "stay_start": "2027-01-19",
-   "stay_end": "2027-12-16",
-   "stay_text": "Jan 19 to Dec 16, 2027",
-   "details": "Black Friday sale. Book between Nov 26 and Nov 29, 2026 for stays from Jan 19 to Dec 16, 2027. Terms and conditions apply. Exact dates and conditions to be confirmed with the hotel.",
-   "kids": false,
-   "advisor_booked": false
-  },
-  {
    "name": "Grace Bay Club",
    "brand": "Grace Bay Club",
    "location": "Providenciales, Turks and Caicos",
@@ -3598,6 +3542,34 @@
    "details": "Stay four consecutive nights and pay for three on the Best Flexible Rate, in any room type including the pool suites and villas. New bookings only, subject to availability. Full prepayment is due 31 days before arrival and cancellation is free up to 31 days before arrival. Plus Virtuoso amenities where applicable.",
    "kids": false,
    "advisor_booked": false
+  },
+  {
+   "name": "Rosewood Miyakojima",
+   "brand": "Rosewood",
+   "location": "Miyakojima, Japan",
+   "area": "Asia",
+   "offer": "One free villa for every ten booked, plus free airport transfers, for groups",
+   "book_by": "2026-12-31",
+   "stay_start": "",
+   "stay_end": "2027-03-31",
+   "stay_text": "Stays through Mar 31, 2027",
+   "details": "Elevated Gatherings is for groups reserving at least ten villas for two nights: one free villa for every ten reserved (up to two), round-trip airport transfers, a welcome drink and welcome amenities in every villa. Event venues come with 15% off, site inspections at preferred rates and one group photo session included. Suited to milestone celebrations, retreats and multi-generational trips.",
+   "kids": false,
+   "advisor_booked": true
+  },
+  {
+   "name": "Rosewood Miyakojima",
+   "brand": "Rosewood",
+   "location": "Miyakojima, Japan",
+   "area": "Asia",
+   "offer": "Seasonal prix fixe dinner at NAGI on the first night",
+   "book_by": "",
+   "stay_start": "",
+   "stay_end": "2027-03-31",
+   "stay_text": "Stays through Mar 31, 2027",
+   "details": "The Stay and Dine at NAGI package includes a seasonal prix fixe dinner at 7:00 p.m. on arrival night at NAGI, the oceanfront Italian restaurant, tailored to each guest's preferences. Exact dates and conditions to be confirmed with the hotel.",
+   "kids": false,
+   "advisor_booked": true
   }
  ]
 }
