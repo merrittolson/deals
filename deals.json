@@ -1,5 +1,5 @@
 {
-  "updated": "December 3, 2026",
+  "updated": "December 4, 2026",
   "deals": [
     {
       "name": "ESPACIO Nagoya Castle",
@@ -3542,6 +3542,104 @@
       "details": "The Residential Retreat offer applies to stays of three nights or more in the private residences at Montage Healdsburg and includes a 15% saving, a $750 resort credit and complimentary valet parking. Plus Virtuoso amenities. Exact dates and conditions to be confirmed with the hotel.",
       "kids": false,
       "advisor_booked": false
+    },
+    {
+      "name": "Villa Luffy",
+      "brand": "ICI & LA Villas",
+      "location": "Toiny, Saint Barthelemy",
+      "area": "Mexico and Caribbean",
+      "offer": "Christmas week at $7,500 instead of $15,000",
+      "book_by": "",
+      "stay_start": "2026-12-20",
+      "stay_end": "2026-12-28",
+      "stay_text": "December 20 to 28, 2026",
+      "details": "Two-bedroom villa with a pool in Toiny. The rate is per week in US dollars and is subject to a 13% service charge and a 5% tourism tax. Availability is subject to change at any time.",
+      "kids": false,
+      "advisor_booked": true
+    },
+    {
+      "name": "Villa Mamiami",
+      "brand": "ICI & LA Villas",
+      "location": "Vitet, Saint Barthelemy",
+      "area": "Mexico and Caribbean",
+      "offer": "Christmas week at $30,000 instead of $40,000",
+      "book_by": "",
+      "stay_start": "2026-12-15",
+      "stay_end": "2026-12-27",
+      "stay_text": "December 15 to 27, 2026",
+      "details": "Three-bedroom villa with a pool in Vitet. The rate is per week in US dollars and is subject to a 13% service charge and a 5% tourism tax. Availability is subject to change at any time.",
+      "kids": false,
+      "advisor_booked": true
+    },
+    {
+      "name": "Villa Pyramide",
+      "brand": "ICI & LA Villas",
+      "location": "Pointe Milou, Saint Barthelemy",
+      "area": "Mexico and Caribbean",
+      "offer": "Christmas week at $54,870 instead of $59,000",
+      "book_by": "",
+      "stay_start": "2026-12-20",
+      "stay_end": "2026-12-28",
+      "stay_text": "December 20 to 28, 2026",
+      "details": "Three-bedroom villa with a pool in Pointe Milou. The rate is per week in US dollars and is subject to a 13% service charge and a 5% tourism tax. Availability is subject to change at any time.",
+      "kids": false,
+      "advisor_booked": true
+    },
+    {
+      "name": "Villa Valentina",
+      "brand": "ICI & LA Villas",
+      "location": "Pointe Milou, Saint Barthelemy",
+      "area": "Mexico and Caribbean",
+      "offer": "Christmas week at $55,000 instead of $75,000",
+      "book_by": "",
+      "stay_start": "2026-12-20",
+      "stay_end": "2026-12-27",
+      "stay_text": "December 20 to 27, 2026",
+      "details": "Four-bedroom villa with a pool in Pointe Milou. The rate is per week in US dollars and is subject to a 13% service charge and a 5% tourism tax. Availability is subject to change at any time.",
+      "kids": false,
+      "advisor_booked": true
+    },
+    {
+      "name": "Villa Grenadine",
+      "brand": "ICI & LA Villas",
+      "location": "Gustavia, Saint Barthelemy",
+      "area": "Mexico and Caribbean",
+      "offer": "Christmas week at $25,000 instead of $35,000",
+      "book_by": "",
+      "stay_start": "2026-12-15",
+      "stay_end": "2026-12-26",
+      "stay_text": "December 15 to 26, 2026",
+      "details": "Four-bedroom villa with a pool in Gustavia. The rate is per week in US dollars and is subject to a 13% service charge and a 5% tourism tax. Availability is subject to change at any time.",
+      "kids": false,
+      "advisor_booked": true
+    },
+    {
+      "name": "Villa Les Palmes",
+      "brand": "ICI & LA Villas",
+      "location": "Colombier, Saint Barthelemy",
+      "area": "Mexico and Caribbean",
+      "offer": "Christmas week at $90,000 instead of $120,000",
+      "book_by": "",
+      "stay_start": "2026-12-15",
+      "stay_end": "2026-12-26",
+      "stay_text": "December 15 to 26, 2026",
+      "details": "Five-bedroom villa with a pool in Colombier. The rate is per week in US dollars and is subject to a 13% service charge and a 5% tourism tax. Availability is subject to change at any time.",
+      "kids": false,
+      "advisor_booked": true
+    },
+    {
+      "name": "Villa Les Roches",
+      "brand": "ICI & LA Villas",
+      "location": "Colombier, Saint Barthelemy",
+      "area": "Mexico and Caribbean",
+      "offer": "Christmas week at $90,000 instead of $120,000",
+      "book_by": "",
+      "stay_start": "2026-12-15",
+      "stay_end": "2026-12-26",
+      "stay_text": "December 15 to 26, 2026",
+      "details": "Five-bedroom villa with a pool in Colombier. The rate is per week in US dollars and is subject to a 13% service charge and a 5% tourism tax. Availability is subject to change at any time.",
+      "kids": false,
+      "advisor_booked": true
     }
   ]
 }
