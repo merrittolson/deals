@@ -1,5 +1,5 @@
 {
- "updated": "December 14, 2026",
+ "updated": "December 15, 2026",
  "deals": [
   {
    "name": "ESPACIO Nagoya Castle",
@@ -2704,34 +2704,6 @@
    "advisor_booked": true
   },
   {
-   "name": "Esperanza, Auberge Resorts Collection",
-   "brand": "Auberge Resorts Collection",
-   "location": "Los Cabos, Mexico",
-   "area": "Mexico and Caribbean",
-   "offer": "40% off best available rates",
-   "book_by": "2026-12-14",
-   "stay_start": "",
-   "stay_end": "",
-   "stay_text": "",
-   "details": "The Discover More Auberge offer of 40% off best available rates has been extended and can be booked through December 14, 2026. Exact dates and conditions to be confirmed with the hotel.",
-   "kids": false,
-   "advisor_booked": false
-  },
-  {
-   "name": "Chileno Bay Resort and Residences, Auberge Resorts Collection",
-   "brand": "Auberge Resorts Collection",
-   "location": "Los Cabos, Mexico",
-   "area": "Mexico and Caribbean",
-   "offer": "40% off best available rates",
-   "book_by": "2026-12-14",
-   "stay_start": "",
-   "stay_end": "",
-   "stay_text": "",
-   "details": "The Discover More Auberge offer of 40% off best available rates has been extended and can be booked through December 14, 2026. Exact dates and conditions to be confirmed with the hotel.",
-   "kids": false,
-   "advisor_booked": false
-  },
-  {
    "name": "All participating resorts",
    "brand": "Club Med",
    "location": "Select resorts",
@@ -2764,12 +2736,12 @@
    "brand": "Rancho Santana",
    "location": "Tola, Nicaragua",
    "area": "Central and South America",
-   "offer": "20% off any accommodation over the festive season",
+   "offer": "20% off end-of-year stays with breakfast, Kids Club and experiences included",
    "book_by": "2026-12-20",
    "stay_start": "",
-   "stay_end": "",
-   "stay_text": "Festive season 2026 to 2027",
-   "details": "20% off any accommodation type over the festive season, with daily breakfast, Kids Club access and unlimited Good Life Experiences included. Clients flying private get an additional $1,000 off PB Jets charter flights. Not combinable with other offers and not valid for groups. Exact dates and conditions to be confirmed with the hotel.",
+   "stay_end": "2027-01-15",
+   "stay_text": "Holiday Week and Festive Week, through Jan 15, 2027",
+   "details": "20% off any accommodation type for stays during Holiday Week and Festive Week, through Jan 15, 2027, with daily breakfast, Kids Club access and unlimited Good Life Experiences included. Not combinable with other offers and not valid for groups. Exact dates and conditions to be confirmed with the hotel.",
    "kids": false,
    "advisor_booked": false
   },
@@ -2982,6 +2954,90 @@
    "details": "20% off eligible private tours operated by Towns of Italy, such as cooking classes, wine days in Tuscany and private Vatican visits, when booked through Merritt by Dec 20, 2026 for travel in December 2026. New individual private tour bookings only, subject to availability, not combinable with other promotions, and discounted bookings are non-refundable.",
    "kids": false,
    "advisor_booked": true
+  },
+  {
+   "name": "La Fantaisie",
+   "brand": "Leitmotiv",
+   "location": "Paris, France",
+   "area": "Europe",
+   "offer": "20% off rooms",
+   "book_by": "",
+   "stay_start": "2026-12-01",
+   "stay_end": "2027-02-28",
+   "stay_text": "Dec 1, 2026 to Feb 28, 2027",
+   "details": "20% off the room rate on selected room categories, suites excluded, breakfast not included. Not valid Dec 26, 2026 to Jan 2, 2027. Free cancellation up to 14 days before arrival.",
+   "kids": false,
+   "advisor_booked": false
+  },
+  {
+   "name": "Casa Monti",
+   "brand": "Leitmotiv",
+   "location": "Rome, Italy",
+   "area": "Europe",
+   "offer": "20% off rooms with breakfast included",
+   "book_by": "",
+   "stay_start": "2026-12-01",
+   "stay_end": "2027-02-28",
+   "stay_text": "Dec 1, 2026 to Feb 28, 2027",
+   "details": "20% off the room rate with breakfast included, rooms only, suites excluded, subject to availability. Not valid Dec 26, 2026 to Jan 2, 2027. Free cancellation up to 14 days before arrival.",
+   "kids": false,
+   "advisor_booked": false
+  },
+  {
+   "name": "Le Coeur de Megève",
+   "brand": "Leitmotiv",
+   "location": "Megève, France",
+   "area": "Europe",
+   "offer": "20% off rooms when booked within 30 days of arrival",
+   "book_by": "",
+   "stay_start": "",
+   "stay_end": "2027-01-31",
+   "stay_text": "Stays through Jan 31, 2027",
+   "details": "20% off the room-only rate for bookings made within 30 days of arrival, for stays through Jan 31, 2027. Subject to availability. Exact dates and conditions to be confirmed with the hotel.",
+   "kids": false,
+   "advisor_booked": false
+  },
+  {
+   "name": "Lindblad Expeditions, National Geographic",
+   "brand": "Lindblad Expeditions",
+   "location": "Select sailings",
+   "area": "Cruises",
+   "offer": "Up to 20% off select voyages plus a 50% reduced deposit",
+   "book_by": "2027-03-02",
+   "stay_start": "",
+   "stay_end": "",
+   "stay_text": "Select departures",
+   "details": "Up to 20% off the cabin fare on select voyages booked by Mar 2, 2027; the savings do not apply to airfare or land programs. Bookings made by Feb 18, 2027 on select voyages outside final payment also get a 50% reduced deposit, with the standard cancellation policy. New bookings only, subject to availability, not combinable with other offers. Exact dates and conditions to be confirmed with the cruise line.",
+   "kids": false,
+   "advisor_booked": false
+  },
+  {
+   "name": "El Encanto",
+   "brand": "El Encanto",
+   "location": "Santa Barbara, USA",
+   "area": "North America",
+   "offer": "15% off the Best Available Rate with breakfast for two and house car service",
+   "book_by": "",
+   "stay_start": "2026-12-21",
+   "stay_end": "2027-01-04",
+   "stay_text": "Dec 21, 2026 to Jan 4, 2027",
+   "details": "A Room of Their Own rate for clients hosting visiting family or friends in Santa Barbara. Includes 15% off the Best Available Rate, daily breakfast for two, a seasonal welcome amenity, Wi-Fi and bike rentals, pool, spa and fitness studio access, and house car service between the hotel and the host's home within three miles. Exact dates and conditions to be confirmed with the hotel.",
+   "kids": false,
+   "advisor_booked": false
+  },
+  {
+   "name": "El Encanto",
+   "brand": "El Encanto",
+   "location": "Santa Barbara, USA",
+   "area": "North America",
+   "offer": "Fourth night free",
+   "book_by": "",
+   "stay_start": "",
+   "stay_end": "",
+   "stay_text": "",
+   "details": "Book three consecutive nights and the fourth night is free. Exact dates and conditions to be confirmed with the hotel.",
+   "kids": false,
+   "advisor_booked": false
   }
  ]
 }
