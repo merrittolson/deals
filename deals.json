@@ -1,5 +1,5 @@
 {
- "updated": "December 18, 2026",
+ "updated": "December 19, 2026",
  "deals": [
   {
    "name": "ESPACIO Nagoya Castle",
@@ -702,20 +702,6 @@
    "advisor_booked": true
   },
   {
-   "name": "Four Seasons Resort Los Cabos at Costa Palmas",
-   "brand": "Four Seasons",
-   "location": "Los Cabos, Mexico",
-   "area": "Mexico and Caribbean",
-   "offer": "Guaranteed one-category upgrade",
-   "book_by": "",
-   "stay_start": "",
-   "stay_end": "2026-12-18",
-   "stay_text": "Through Dec 18, 2026",
-   "details": "Guaranteed one-category room upgrade at time of booking on new reservations. Does not apply to suites, residences or villas. Available when booked through Merritt.",
-   "kids": false,
-   "advisor_booked": true
-  },
-  {
    "name": "Four Seasons Resort Maldives at Kuda Huraa",
    "brand": "Four Seasons",
    "location": "Maldives",
@@ -1020,20 +1006,6 @@
    "stay_end": "2026-12-19",
    "stay_text": "Through Dec 19, 2026",
    "details": "Book three nights or more and receive a guaranteed double upgrade at time of booking on new reservations, based on availability of the upgrade category. Available when booked through Merritt.",
-   "kids": false,
-   "advisor_booked": true
-  },
-  {
-   "name": "Four Seasons Hotel Tokyo at Otemachi",
-   "brand": "Four Seasons",
-   "location": "Tokyo, Japan",
-   "area": "Asia",
-   "offer": "Additional USD 1,000 hotel credit on a two-night stay",
-   "book_by": "",
-   "stay_start": "",
-   "stay_end": "2026-12-18",
-   "stay_text": "Through Dec 18, 2026",
-   "details": "Book two nights or more and receive an additional USD 1,000 hotel credit on new reservations. A one-night deposit is required at time of booking. Available when booked through Merritt.",
    "kids": false,
    "advisor_booked": true
   },
@@ -2158,20 +2130,6 @@
    "advisor_booked": false
   },
   {
-   "name": "Hotel del Coronado, Shore House",
-   "brand": "Hilton (Curio Collection and LXR)",
-   "location": "Coronado, California, USA",
-   "area": "North America",
-   "offer": "Upgrade at booking",
-   "book_by": "2026-12-18",
-   "stay_start": "2026-11-25",
-   "stay_end": "2027-03-03",
-   "stay_text": "Now to Mar 3, 2027",
-   "details": "A view upgrade within the same room type at the time of booking, for example guestroom to guestroom or villa to villa. Blackout dates are Nov 25 to 27 and Dec 18 to 31, 2026, and Jan 1, Feb 13 and 14, 2027. Plus Crown Club benefits when booked through Merritt: daily breakfast for two, a dining credit, a resort credit, an upgrade and early check-in and late check-out when available.",
-   "kids": false,
-   "advisor_booked": false
-  },
-  {
    "name": "1 Hotel Hanalei Bay",
    "brand": "1 Hotels",
    "location": "Kauai, Hawaii, USA",
@@ -2436,20 +2394,6 @@
    "details": "Five-bedroom villa with a pool in Colombier. The rate is per week in US dollars and is subject to a 13% service charge and a 5% tourism tax. Availability is subject to change at any time.",
    "kids": false,
    "advisor_booked": true
-  },
-  {
-   "name": "Château St. Gerlach",
-   "brand": "Relais & Châteaux",
-   "location": "Valkenburg aan de Geul, Netherlands",
-   "area": "Europe",
-   "offer": "Two-night TEFAF Maastricht art fair package from EUR 1,435 per person",
-   "book_by": "2026-12-18",
-   "stay_start": "2027-03-13",
-   "stay_end": "2027-03-15",
-   "stay_text": "Mar 13 to 15, 2027",
-   "details": "Two nights with breakfast, a Taittinger welcome aperitif, all-day access to TEFAF Maastricht with a private guided tour, shuttle transfers, and a five-course wine-paired dinner at Château Neercanne. Extra nights can be added before or after, subject to availability. Full prepayment is non-refundable, places are limited, and the weekend runs only if enough guests sign up.",
-   "kids": false,
-   "advisor_booked": false
   },
   {
    "name": "All participating lodges and camps",
@@ -3260,6 +3204,20 @@
    "stay_end": "",
    "stay_text": "From Jan 4, 2027",
    "details": "From January 4, 2027 rates start at USD 300 per person per night, with 10% off all-inclusive packages for stays of four nights. Exact dates and conditions to be confirmed with the hotel.",
+   "kids": false,
+   "advisor_booked": false
+  },
+  {
+   "name": "Glenapp Castle",
+   "brand": "Glenapp Castle",
+   "location": "Ballantrae, Scotland",
+   "area": "UK and Ireland",
+   "offer": "Start the Year in Style winter rate from £295 per room per night",
+   "book_by": "",
+   "stay_start": "2027-01-01",
+   "stay_end": "2027-02-28",
+   "stay_text": "January and February 2027",
+   "details": "Rooms from £295 per room per night for stays in January and February 2027. Exact dates and conditions to be confirmed with the hotel.",
    "kids": false,
    "advisor_booked": false
   }
