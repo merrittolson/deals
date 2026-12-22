@@ -1,5 +1,5 @@
 {
- "updated": "December 21, 2026",
+ "updated": "December 22, 2026",
  "deals": [
   {
    "name": "ESPACIO Nagoya Castle",
@@ -3150,6 +3150,20 @@
    "details": "Rooms from £295 per room per night for stays in January and February 2027. Exact dates and conditions to be confirmed with the hotel.",
    "kids": false,
    "advisor_booked": false
+  },
+  {
+   "name": "Ponant Explorations",
+   "brand": "Ponant Explorations",
+   "location": "Select sailings",
+   "area": "Cruises",
+   "offer": "Up to 20% off select 2027 voyages",
+   "book_by": "2027-01-04",
+   "stay_start": "",
+   "stay_end": "",
+   "stay_text": "Most 2027 Smithsonian Journeys voyages and selected other sailings",
+   "details": "Up to 20% off a selection of cruises and stateroom categories for new bookings made by Jan 4, 2027, when booked through Merritt. Not combinable with flight credits, solo supplement offers, onboard credit or other exclusive offers, but it can be combined with Ponant Bonus and loyalty discounts. Subject to availability; qualifying voyages confirmed at the time of booking.",
+   "kids": false,
+   "advisor_booked": true
   }
  ]
 }
