@@ -1,5 +1,5 @@
 {
- "updated": "December 22, 2026",
+ "updated": "December 23, 2026",
  "deals": [
   {
    "name": "ESPACIO Nagoya Castle",
@@ -909,62 +909,6 @@
    "stay_text": "",
    "details": "Stay two nights or more at both Four Seasons Hotel Seoul and Four Seasons Hotel Tokyo at Otemachi on one trip and receive a one-way airport transfer plus a USD 100 hotel credit at each hotel. Exact dates and conditions to be confirmed with the hotel. Available when booked through Merritt.",
    "kids": false,
-   "advisor_booked": true
-  },
-  {
-   "name": "Four Seasons Safari Lodge Serengeti",
-   "brand": "Four Seasons",
-   "location": "Serengeti, Tanzania",
-   "area": "Middle East and Africa",
-   "offer": "Guaranteed upgrade",
-   "book_by": "",
-   "stay_start": "",
-   "stay_end": "2026-12-22",
-   "stay_text": "Through Dec 22, 2026",
-   "details": "Guaranteed upgrade at time of booking on new reservations, based on availability. Excludes suites, residences and villas. Available when booked through Merritt.",
-   "kids": false,
-   "advisor_booked": true
-  },
-  {
-   "name": "Four Seasons Resort Seychelles",
-   "brand": "Four Seasons",
-   "location": "Mahé, Seychelles",
-   "area": "Indian Ocean",
-   "offer": "Additional resort credit up to USD 1,500",
-   "book_by": "",
-   "stay_start": "",
-   "stay_end": "2026-12-22",
-   "stay_text": "Through Dec 22, 2026",
-   "details": "Additional resort credit of up to USD 1,500 when booking select accommodation types on new reservations. Exact dates and conditions to be confirmed with the hotel. Available when booked through Merritt.",
-   "kids": false,
-   "advisor_booked": true
-  },
-  {
-   "name": "Four Seasons Resort Seychelles at Desroches Island",
-   "brand": "Four Seasons",
-   "location": "Desroches Island, Seychelles",
-   "area": "Indian Ocean",
-   "offer": "Additional resort credit of USD 700 to USD 1,200",
-   "book_by": "",
-   "stay_start": "",
-   "stay_end": "2026-12-22",
-   "stay_text": "Through Dec 22, 2026",
-   "details": "Additional USD 700 resort credit when booking a suite or one-bedroom villa, or USD 1,200 when booking a residence, Presidential Villa or Desroches Suite, on new reservations. Available when booked through Merritt.",
-   "kids": false,
-   "advisor_booked": true
-  },
-  {
-   "name": "Four Seasons Resort Seychelles at Desroches Island",
-   "brand": "Four Seasons",
-   "location": "Desroches Island, Seychelles",
-   "area": "Indian Ocean",
-   "offer": "Children under 12 stay and eat free",
-   "book_by": "",
-   "stay_start": "",
-   "stay_end": "2026-12-22",
-   "stay_text": "Through Dec 22, 2026",
-   "details": "Children under 12 stay and eat free on new reservations. Complimentary meals for children follow the meal plan booked for the adults. Available when booked through Merritt.",
-   "kids": true,
    "advisor_booked": true
   },
   {
@@ -3164,6 +3108,20 @@
    "details": "Up to 20% off a selection of cruises and stateroom categories for new bookings made by Jan 4, 2027, when booked through Merritt. Not combinable with flight credits, solo supplement offers, onboard credit or other exclusive offers, but it can be combined with Ponant Bonus and loyalty discounts. Subject to availability; qualifying voyages confirmed at the time of booking.",
    "kids": false,
    "advisor_booked": true
+  },
+  {
+   "name": "Club Med St. Croix",
+   "brand": "Club Med",
+   "location": "St. Croix, U.S. Virgin Islands",
+   "area": "Mexico and Caribbean",
+   "offer": "Up to 40% off opening-season stays",
+   "book_by": "",
+   "stay_start": "2027-11-01",
+   "stay_end": "",
+   "stay_text": "From the November 2027 opening",
+   "details": "New all-suite Exclusive Collection resort opening in November 2027, with all sea-view and seafront suites, private airport transfers, all-day dining and daily champagne included. Reservations are now open, including for the 2027 festive season. Exact dates and conditions to be confirmed with the resort.",
+   "kids": false,
+   "advisor_booked": false
   }
  ]
 }
