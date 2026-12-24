@@ -1,5 +1,5 @@
 {
- "updated": "December 23, 2026",
+ "updated": "December 24, 2026",
  "deals": [
   {
    "name": "ESPACIO Nagoya Castle",
@@ -2420,20 +2420,6 @@
    "stay_end": "2027-01-02",
    "stay_text": "Valid for stays December 18, 2026 to January 2, 2027",
    "details": "Stay two nights for an extra $100 resort credit, three nights for $200, four or more nights for $300, or book a Premium Suite for $400. This is in addition to daily breakfast for two, a $100 resort credit, early check-in and 4pm late check-out when booked through Merritt. Exact dates and conditions to be confirmed with the hotel.",
-   "kids": false,
-   "advisor_booked": true
-  },
-  {
-   "name": "Rosewood Baha Mar",
-   "brand": "Rosewood",
-   "location": "Nassau, Bahamas",
-   "area": "Mexico and Caribbean",
-   "offer": "$200 resort credit on Thanksgiving 2027 stays",
-   "book_by": "2026-12-23",
-   "stay_start": "2027-11-22",
-   "stay_end": "2027-11-28",
-   "stay_text": "Nov 22 to 28, 2027",
-   "details": "Early access to Thanksgiving week 2027 with a $200 resort credit when booked through Merritt between December 9 and 23, 2026. The credit cannot be combined with other offers. Plus Rosewood Elite amenities.",
    "kids": false,
    "advisor_booked": true
   },
