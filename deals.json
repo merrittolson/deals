@@ -1,5 +1,5 @@
 {
- "updated": "December 24, 2026",
+ "updated": "December 25, 2026",
  "deals": [
   {
    "name": "ESPACIO Nagoya Castle",
@@ -2344,20 +2344,6 @@
    "brand": "St. Regis",
    "location": "Budapest, Hungary",
    "area": "Europe",
-   "offer": "25% off stays with breakfast through Dec 24, 2026",
-   "book_by": "",
-   "stay_start": "",
-   "stay_end": "2026-12-24",
-   "stay_text": "Until Dec 24, 2026",
-   "details": "Your Exclusive Invitation to Budapest offer: 25% savings on accommodation with daily a la carte breakfast for stays through December 24, 2026, timed to the Budapest Christmas markets. Exact dates and conditions to be confirmed with the hotel.",
-   "kids": false,
-   "advisor_booked": false
-  },
-  {
-   "name": "The St. Regis Budapest",
-   "brand": "St. Regis",
-   "location": "Budapest, Hungary",
-   "area": "Europe",
    "offer": "25% off stays with breakfast, Jan 2 to Apr 30, 2027",
    "book_by": "",
    "stay_start": "2027-01-02",
@@ -2434,20 +2420,6 @@
    "stay_end": "2026-12-31",
    "stay_text": "December 2026 through spring 2027",
    "details": "All-inclusive mountain stays with group ski lessons and lift passes included, featured at Club Med Quebec Charlevoix, Club Med Grand Massif Samoens Morillon and Club Med Tignes for December, Presidents' Week and spring skiing. Savings vary by resort and date. Exact dates and conditions to be confirmed with the hotel.",
-   "kids": false,
-   "advisor_booked": false
-  },
-  {
-   "name": "Herdade da Malhadinha Nova",
-   "brand": "Herdade da Malhadinha Nova",
-   "location": "Albernoa, Portugal",
-   "area": "Europe",
-   "offer": "Extra 10% off stays through March 2027",
-   "book_by": "2026-12-24",
-   "stay_start": "",
-   "stay_end": "2027-03-31",
-   "stay_text": "Stays until Mar 31, 2027",
-   "details": "Book by December 24, 2026 for an additional 10% off stays through March 31, 2027, minimum two nights. Excludes the Valentine's Day, Carnival and Easter periods. Not combinable with other offers.",
    "kids": false,
    "advisor_booked": false
   },
