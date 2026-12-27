@@ -1,5 +1,5 @@
 {
-  "updated": "December 26, 2026",
+  "updated": "December 27, 2026",
   "deals": [
     {
       "name": "ESPACIO Nagoya Castle",
@@ -152,20 +152,6 @@
       "stay_end": "2026-12-27",
       "stay_text": "Three nights arriving Dec 23 or 24, 2026 only",
       "details": "The package is a three-night stay arriving December 23 or 24 only and includes champagne and festive treats on arrival, English breakfast daily, Christmas lunch in Dante Mayfair or the French Salon (drinks not included), a horse-drawn carriage ride around Mayfair, a Claridge's stocking, Christmas morning carols, children's entertainers on Christmas Eve and Christmas Day, a visit from Father Christmas and guaranteed 2pm check-out. A Christmas tree in the room is only for Mayfair Suites and above. A 50% non-refundable deposit is due at booking and the balance, also non-refundable, is due November 25, 2026; it is for new bookings only and cannot be combined with other offers, negotiated rates or Virtuoso or preferred partner amenities. Rates include 20% VAT but not the 5% discretionary service charge.",
-      "kids": false,
-      "advisor_booked": false
-    },
-    {
-      "name": "The Connaught",
-      "brand": "Maybourne",
-      "location": "London, UK",
-      "area": "UK and Ireland",
-      "offer": "Two-night Christmas package with Christmas Day lunch, carriage ride, breakfast and stockings",
-      "book_by": "",
-      "stay_start": "2026-12-24",
-      "stay_end": "2026-12-26",
-      "stay_text": "Two nights arriving Dec 24, 2026 only",
-      "details": "The package is a two-night stay arriving December 24 only and includes champagne and festive treats on arrival, English breakfast on Christmas Day and Boxing Day, Christmas Day lunch at Jean-Georges, Helene Darroze or The Connaught Grill (drinks not included, and Helene Darroze carries a supplement of 190 pounds per adult and 120 pounds per child, The Connaught Grill 10 pounds per person), a horse-drawn carriage ride around Mayfair, stockings for everyone, a personalised letter from Father Christmas for children, Christmas Eve carols and guaranteed 2pm check-out. A Christmas tree in the room is only for the Coburg Suite and above. A 50% non-refundable deposit is due at booking and the balance, also non-refundable, is due November 25, 2026; new bookings only and not combinable with other offers, negotiated or consortia rates or partner amenities.",
       "kids": false,
       "advisor_booked": false
     },
@@ -1948,48 +1934,6 @@
       "advisor_booked": true
     },
     {
-      "name": "Hotel del Coronado, Shore House and Beach Village",
-      "brand": "Hilton (Curio Collection and LXR)",
-      "location": "Coronado, California, USA",
-      "area": "North America",
-      "offer": "Third night free",
-      "book_by": "2026-12-26",
-      "stay_start": "2026-11-25",
-      "stay_end": "2027-03-03",
-      "stay_text": "Now to Mar 3, 2027",
-      "details": "Three-night stays in the Shore House and Beach Village neighborhoods, priced as 33 percent off. Blackout dates include Nov 25 and 27, Dec 19, 20, 24, 27 and 30, 2026, and Jan 1, Feb 13 and 14, 2027. Plus Crown Club benefits when booked through Merritt: daily breakfast for two, a dining credit, a resort credit, an upgrade and early check-in and late check-out when available.",
-      "kids": false,
-      "advisor_booked": false
-    },
-    {
-      "name": "Hotel del Coronado, The Victorian, The Views and The Cabanas",
-      "brand": "Hilton (Curio Collection and LXR)",
-      "location": "Coronado, California, USA",
-      "area": "North America",
-      "offer": "Third night free",
-      "book_by": "2026-12-26",
-      "stay_start": "2026-11-25",
-      "stay_end": "2027-03-10",
-      "stay_text": "Now to Mar 10, 2027",
-      "details": "Three-night stays in the Victorian, Views and Cabanas neighborhoods, priced as 33 percent off. Blackout dates are Nov 26 and 27, Dec 18, 21, 25, 28 and 31, 2026, and Feb 13, 2027. Plus Crown Club benefits when booked through Merritt: daily breakfast for two, a dining credit, a resort credit, an upgrade and early check-in and late check-out when available.",
-      "kids": false,
-      "advisor_booked": false
-    },
-    {
-      "name": "Hotel del Coronado, Shore House and Beach Village",
-      "brand": "Hilton (Curio Collection and LXR)",
-      "location": "Coronado, California, USA",
-      "area": "North America",
-      "offer": "Fourth night free",
-      "book_by": "2026-12-26",
-      "stay_start": "2027-04-18",
-      "stay_end": "2027-06-17",
-      "stay_text": "Apr 18 to Jun 17, 2027",
-      "details": "Four-night stays in the Shore House and Beach Village neighborhoods, priced as 25 percent off. Blackout dates are Apr 19 and 22, May 28, 30 and 31, and Jun 12 and 17, 2027. Plus Crown Club benefits when booked through Merritt: daily breakfast for two, a dining credit, a resort credit, an upgrade and early check-in and late check-out when available.",
-      "kids": false,
-      "advisor_booked": false
-    },
-    {
       "name": "1 Hotel Hanalei Bay",
       "brand": "1 Hotels",
       "location": "Kauai, Hawaii, USA",
@@ -2210,48 +2154,6 @@
       "stay_end": "2026-12-27",
       "stay_text": "December 20 to 27, 2026",
       "details": "Four-bedroom villa with a pool in Pointe Milou. The rate is per week in US dollars and is subject to a 13% service charge and a 5% tourism tax. Availability is subject to change at any time.",
-      "kids": false,
-      "advisor_booked": true
-    },
-    {
-      "name": "Villa Grenadine",
-      "brand": "ICI & LA Villas",
-      "location": "Gustavia, Saint Barthelemy",
-      "area": "Mexico and Caribbean",
-      "offer": "Christmas week at $25,000 instead of $35,000",
-      "book_by": "",
-      "stay_start": "2026-12-15",
-      "stay_end": "2026-12-26",
-      "stay_text": "December 15 to 26, 2026",
-      "details": "Four-bedroom villa with a pool in Gustavia. The rate is per week in US dollars and is subject to a 13% service charge and a 5% tourism tax. Availability is subject to change at any time.",
-      "kids": false,
-      "advisor_booked": true
-    },
-    {
-      "name": "Villa Les Palmes",
-      "brand": "ICI & LA Villas",
-      "location": "Colombier, Saint Barthelemy",
-      "area": "Mexico and Caribbean",
-      "offer": "Christmas week at $90,000 instead of $120,000",
-      "book_by": "",
-      "stay_start": "2026-12-15",
-      "stay_end": "2026-12-26",
-      "stay_text": "December 15 to 26, 2026",
-      "details": "Five-bedroom villa with a pool in Colombier. The rate is per week in US dollars and is subject to a 13% service charge and a 5% tourism tax. Availability is subject to change at any time.",
-      "kids": false,
-      "advisor_booked": true
-    },
-    {
-      "name": "Villa Les Roches",
-      "brand": "ICI & LA Villas",
-      "location": "Colombier, Saint Barthelemy",
-      "area": "Mexico and Caribbean",
-      "offer": "Christmas week at $90,000 instead of $120,000",
-      "book_by": "",
-      "stay_start": "2026-12-15",
-      "stay_end": "2026-12-26",
-      "stay_text": "December 15 to 26, 2026",
-      "details": "Five-bedroom villa with a pool in Colombier. The rate is per week in US dollars and is subject to a 13% service charge and a 5% tourism tax. Availability is subject to change at any time.",
       "kids": false,
       "advisor_booked": true
     },
