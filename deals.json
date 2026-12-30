@@ -1,5 +1,5 @@
 {
- "updated": "December 29, 2026",
+ "updated": "December 30, 2026",
  "deals": [
   {
    "name": "ESPACIO Nagoya Castle",
@@ -2202,14 +2202,14 @@
   {
    "name": "All participating resorts",
    "brand": "Club Med",
-   "location": "Select ski resorts in Quebec and the French Alps",
+   "location": "Caribbean, Mexico and ski resorts in Canada and France",
    "area": "Multiple areas",
-   "offer": "Up to 40% off all-inclusive ski stays",
-   "book_by": "",
-   "stay_start": "2026-12-09",
-   "stay_end": "2026-12-31",
-   "stay_text": "December 2026 through spring 2027",
-   "details": "All-inclusive mountain stays with group ski lessons and lift passes included, featured at Club Med Quebec Charlevoix, Club Med Grand Massif Samoens Morillon and Club Med Tignes for December, Presidents' Week and spring skiing. Savings vary by resort and date. Exact dates and conditions to be confirmed with the hotel.",
+   "offer": "Up to 40% off all-inclusive stays plus up to $300 in instant savings",
+   "book_by": "2027-01-04",
+   "stay_start": "",
+   "stay_end": "",
+   "stay_text": "Winter and spring 2027",
+   "details": "Applies to winter and spring 2027 stays at participating Club Med resorts, from Caribbean and Mexican beach resorts to all-inclusive ski resorts in Quebec and the French Alps. Savings vary by resort and travel date. Exact dates and conditions to be confirmed with the hotel.",
    "kids": false,
    "advisor_booked": false
   },
@@ -2898,6 +2898,20 @@
    "details": "For new bookings made January 1 to February 28, 2027. Includes a free two-category suite upgrade up to a Penthouse Suite on applicable voyages, a 50% reduced deposit, and up to 30% savings on select sailings in select suite categories. The upgrade excludes Seven Seas Prestige inaugural sailings, Grand Voyages and World Cruises, and the reduced deposit does not apply to Distinctive Suites or voyages of 50 nights or more. Capacity controlled and for US and Canada residents.",
    "kids": false,
    "advisor_booked": false
+  },
+  {
+   "name": "Spring break family itineraries",
+   "brand": "Family Twist",
+   "location": "Barcelona, Andalusia and Edinburgh",
+   "area": "Europe",
+   "offer": "Free one-hour private family photoshoot",
+   "book_by": "",
+   "stay_start": "2027-03-01",
+   "stay_end": "2027-04-30",
+   "stay_text": "Mar 1 to Apr 30, 2027",
+   "details": "A complimentary one-hour private family photoshoot on custom family itineraries in Barcelona, Malaga and Andalusia, or Edinburgh and the Highlands, with activities designed for teens, when booked through Merritt. Travel between March 1 and April 30, 2027. Conditions apply.",
+   "kids": true,
+   "advisor_booked": true
   }
  ]
 }
