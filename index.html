@@ -199,8 +199,8 @@
   </div>
 
   <div class="notes">
-    <p><strong>Need help booking?</strong> Use the <a href="https://sarahwlee.travelwits.com/?advisor=merritt" target="_blank" rel="noopener">booking engine</a> with access code <strong>VIPTRAVELER</strong>, or email <a href="mailto:merritt@sarahwlee.com">merritt@sarahwlee.com</a> and I'll book it for you.</p>
-    <p><strong>Traveling with children?</strong> The booking engine counts every guest as an adult, so please email me and I'll set the booking up with the right rates for kids.</p>
+    <p><strong>Ready to book?</strong> Email <a href="mailto:merritt@travelwithmerritt.com">merritt@travelwithmerritt.com</a> with the offer and your dates and I'll book it for you.</p>
+    <p><strong>Traveling with children?</strong> Mention their ages in your email and I'll set the booking up with the right rates for kids.</p>
   </div>
 
   <p class="count" id="count"></p>
@@ -226,8 +226,7 @@
 
 <script>
 (function () {
-  var BOOK = 'https://sarahwlee.travelwits.com/?advisor=merritt';
-  var MAIL = 'mailto:merritt@sarahwlee.com';
+  var MAIL = 'mailto:merritt@travelwithmerritt.com';
   var deals = [];
   var q = document.getElementById('q');
   var areaSel = document.getElementById('area');
@@ -267,10 +266,7 @@
     return '<span class="muted">Not stated</span>';
   }
   function how(d) {
-    if (d.advisor_booked) {
-      return '<span class="how">Email <a href="' + MAIL + '">Merritt</a> to book this one.</span>';
-    }
-    return '<span class="how">Book in the <a href="' + BOOK + '" target="_blank" rel="noopener">booking engine</a> or email <a href="' + MAIL + '">Merritt</a>.</span>';
+    return '<span class="how">Email <a href="' + MAIL + '">Merritt</a> to book this one.</span>';
   }
   function kids(d) {
     return d.kids ? '<span class="kids">Traveling with kids? Email Merritt so the booking is set up with the right rates.</span>' : '';
@@ -362,7 +358,7 @@
       document.getElementById('count').textContent = '';
       var e = document.getElementById('empty');
       e.hidden = false;
-      e.textContent = 'The offers could not be loaded right now. Please refresh the page, or email merritt@sarahwlee.com.';
+      e.textContent = 'The offers could not be loaded right now. Please refresh the page, or email merritt@travelwithmerritt.com.';
       document.getElementById('table').style.display = 'none';
       postHeight();
     });
